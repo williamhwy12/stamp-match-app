@@ -1,0 +1,7 @@
+streamlit>=1.28
+python-docx
+Pillow
+lxml
+PyMuPDF
+imagehash
+pytesseract

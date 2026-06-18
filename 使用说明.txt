@@ -1,0 +1,32 @@
+============================================
+  🔖 智能盖章页匹配 — 使用说明
+============================================
+
+【三种使用方式，任选其一】
+
+  方式一：网页版（推荐，对方无需安装任何东西）
+    1. 启动: streamlit run app.py
+    2. 浏览器打开 http://localhost:8501
+    3. 上传 PDF + Word → 点击开始 → 下载结果
+
+  方式二：Mac 双击运行
+    双击「双击运行.command」→ 选文件 → 等结果
+
+  方式三：Windows 双击运行
+    双击「双击运行.bat」→ 拖入路径 → 等结果
+    （需先装 Tesseract-OCR，见下方）
+
+【分享给外网用户（免费）】
+  1. 把代码传到 GitHub 仓库
+  2. 到 https://streamlit.io/cloud 用 GitHub 登录
+  3. 选择仓库 → 部署 → 获得公开链接
+  4. 对方浏览器打开链接就能用
+
+【电脑要求】
+  网页版: 服务端需要 Python 3 + OCR引擎
+  Mac:     macOS 系统
+  Win:     Win10/11 + Tesseract-OCR
+
+【首次运行网页版】
+  pip install -r requirements.txt
+  streamlit run app.py
